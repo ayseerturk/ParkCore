@@ -1,0 +1,28 @@
+[*] ParkCore PK-008 evidence. Open with build/regression/system_3x10.ghw
+[timestart] 45585000000000000
+[size] 1500 620
+[pos] -1 -1
+*-44.167143 45585000000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 0
+[signals_width] 160
+[sst_expanded] 0
+@28
++{exit A} top.tb_parkcore_top.raw_a[1]
+@28
++{exit B} top.tb_parkcore_top.raw_b[1]
+@28
++{exit passage} top.tb_parkcore_top.dut.g_zone[1].passage.state
+@28
++{exit gate} top.tb_parkcore_top.dut.exit_gate.state
+@28
++{exit_open} top.tb_parkcore_top.exit_open
+@28
++{entry A} top.tb_parkcore_top.raw_a[0]
+@28
++{entry B} top.tb_parkcore_top.raw_b[0]
+@28
++{entry gate} top.tb_parkcore_top.dut.entry_gate.state
+@28
++{entry_open} top.tb_parkcore_top.entry_open
+[pattern_trace] 1
+[pattern_trace] 0

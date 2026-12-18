@@ -1,0 +1,10 @@
+# Store every file byte for byte: no line-ending conversion.
+# The sources use LF; the PowerShell scripts are UTF-8 with BOM.
+* -text
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+
+*.vhd linguist-language=VHDL

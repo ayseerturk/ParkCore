@@ -1,0 +1,42 @@
+[*] ParkCore PK-007 evidence. Open with build/regression/entry_gate_seed1.ghw
+[timestart] 345000000000000
+[size] 1500 620
+[pos] -1 -1
+*-43.860166 345000000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.tb_entry_gate_fsm.
+[sst_width] 0
+[signals_width] 150
+[sst_expanded] 0
+@28
+top.tb_entry_gate_fsm.phase
+@28
+top.tb_entry_gate_fsm.rst
+@28
++{sensor A} top.tb_entry_gate_fsm.sensors[1]
+@28
++{sensor B} top.tb_entry_gate_fsm.sensors[0]
+@28
+top.tb_entry_gate_fsm.emergency
+@28
+top.tb_entry_gate_fsm.has_space
+@200
+-Entry FSM
+@28
+top.tb_entry_gate_fsm.dut.state
+@24
+top.tb_entry_gate_fsm.dut.timer_ticks
+@28
+top.tb_entry_gate_fsm.dut.unassigned
+@200
+-Outputs
+@28
+top.tb_entry_gate_fsm.barrier_open
+@28
+top.tb_entry_gate_fsm.denied
+@28
+top.tb_entry_gate_fsm.admit
+@24
+top.tb_entry_gate_fsm.admits
+[pattern_trace] 1
+[pattern_trace] 0

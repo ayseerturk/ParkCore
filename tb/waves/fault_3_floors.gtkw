@@ -1,0 +1,50 @@
+[*] ParkCore PK-007 evidence. Open with build/regression/fault_3_floors.ghw
+[timestart] 610000000
+[size] 1500 620
+[pos] -1 -1
+*-25.076877 610000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.tb_fault_manager.
+[sst_width] 0
+[signals_width] 150
+[sst_expanded] 0
+@28
+top.tb_fault_manager.phase
+@28
+top.tb_fault_manager.clk
+@28
+top.tb_fault_manager.rst
+@28
+top.tb_fault_manager.ack
+@200
+-Causes
+@28
++{sequence} top.tb_fault_manager.dut.faults_now[0]
+@28
++{timeout} top.tb_fault_manager.dut.faults_now[1]
+@28
++{count_integrity} top.tb_fault_manager.dut.faults_now[2]
+@28
++{over_capacity} top.tb_fault_manager.dut.faults_now[3]
+@28
++{wrong_way} top.tb_fault_manager.dut.faults_now[4]
+@28
++{transit} top.tb_fault_manager.dut.faults_now[5]
+@200
+-Flags
+@28
++{SEQUENCE} top.tb_fault_manager.flags[0]
+@28
++{TIMEOUT} top.tb_fault_manager.flags[1]
+@28
++{COUNT_INTEGRITY} top.tb_fault_manager.flags[2]
+@28
++{OVER_CAPACITY} top.tb_fault_manager.flags[3]
+@28
++{WRONG_WAY} top.tb_fault_manager.flags[4]
+@28
++{TRANSIT} top.tb_fault_manager.flags[5]
+@28
+top.tb_fault_manager.alarm
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,40 @@
+[*] ParkCore PK-008 evidence. Open with build/regression/system_3x10.ghw
+[timestart] 7800000000000000
+[size] 1500 620
+[pos] -1 -1
+*-45.731928 7800000000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 0
+[signals_width] 160
+[sst_expanded] 0
+@28
++{entry A} top.tb_parkcore_top.raw_a[0]
+@28
++{entry B} top.tb_parkcore_top.raw_b[0]
+@28
++{exit A} top.tb_parkcore_top.raw_a[1]
+@28
++{exit B} top.tb_parkcore_top.raw_b[1]
+@28
++{floor 1 A} top.tb_parkcore_top.raw_a[2]
+@28
++{floor 1 B} top.tb_parkcore_top.raw_b[2]
+@28
++{floor 2 A} top.tb_parkcore_top.raw_a[3]
+@28
++{floor 2 B} top.tb_parkcore_top.raw_b[3]
+@28
++{floor 3 A} top.tb_parkcore_top.raw_a[4]
+@28
++{floor 3 B} top.tb_parkcore_top.raw_b[4]
+@24
+#{total} top.tb_parkcore_top.total[5] top.tb_parkcore_top.total[4] top.tb_parkcore_top.total[3] top.tb_parkcore_top.total[2] top.tb_parkcore_top.total[1] top.tb_parkcore_top.total[0]
+@24
+#{transit} top.tb_parkcore_top.transit[5] top.tb_parkcore_top.transit[4] top.tb_parkcore_top.transit[3] top.tb_parkcore_top.transit[2] top.tb_parkcore_top.transit[1] top.tb_parkcore_top.transit[0]
+@24
+#{floor 1} top.tb_parkcore_top.floors[4] top.tb_parkcore_top.floors[3] top.tb_parkcore_top.floors[2] top.tb_parkcore_top.floors[1] top.tb_parkcore_top.floors[0]
+@24
+#{floor 2} top.tb_parkcore_top.floors[9] top.tb_parkcore_top.floors[8] top.tb_parkcore_top.floors[7] top.tb_parkcore_top.floors[6] top.tb_parkcore_top.floors[5]
+@24
+#{floor 3} top.tb_parkcore_top.floors[14] top.tb_parkcore_top.floors[13] top.tb_parkcore_top.floors[12] top.tb_parkcore_top.floors[11] top.tb_parkcore_top.floors[10]
+[pattern_trace] 1
+[pattern_trace] 0

@@ -1,0 +1,12 @@
+# Library mapping for the VHDL language server (VHDL-LS / rust_hdl), used only for editor analysis.
+# The simulation and synthesis scripts do not read this file. Paths are relative to the repository root.
+[libraries]
+# Design, testbenches and the timing replay recorder, analysed as GHDL's default library.
+# tb/system_adapter.vhd and tb/netlist_adapter.vhd are left out: each declares a second parkcore_top.
+parkcore.files = ["src/*.vhd", "tb/tb_*.vhd", "tb/gate/*.vhd"]
+
+# run_regression.ps1 -System compiles the RTL into library rtl and the adapter into work.
+rtl.files = ["src/*.vhd"]
+system_adapter.files = ["src/parkcore_pkg.vhd", "tb/system_adapter.vhd"]
+
+# tb/netlist_adapter.vhd instantiates parkcore_net, which Vivado generates; it is not mapped.

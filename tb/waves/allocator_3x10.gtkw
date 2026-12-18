@@ -1,0 +1,34 @@
+[*] ParkCore PK-007 evidence. Open with build/regression/allocator_3x10.ghw
+[timestart] 0
+[size] 1500 620
+[pos] -1 -1
+*-24.650612 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.tb_floor_allocator.
+[sst_width] 0
+[signals_width] 150
+[sst_expanded] 0
+@28
+top.tb_floor_allocator.phase
+@28
+top.tb_floor_allocator.clk
+@28
+top.tb_floor_allocator.rst
+@24
+#{floor 1} top.tb_floor_allocator.counts[4] top.tb_floor_allocator.counts[3] top.tb_floor_allocator.counts[2] top.tb_floor_allocator.counts[1] top.tb_floor_allocator.counts[0]
+@24
+#{floor 2} top.tb_floor_allocator.counts[9] top.tb_floor_allocator.counts[8] top.tb_floor_allocator.counts[7] top.tb_floor_allocator.counts[6] top.tb_floor_allocator.counts[5]
+@24
+#{floor 3} top.tb_floor_allocator.counts[14] top.tb_floor_allocator.counts[13] top.tb_floor_allocator.counts[12] top.tb_floor_allocator.counts[11] top.tb_floor_allocator.counts[10]
+@28
+top.tb_floor_allocator.available
+@24
+top.tb_floor_allocator.dut.best_floor
+@28
+top.tb_floor_allocator.admit
+@24
+#{assigned (0=floor 1)} top.tb_floor_allocator.assigned[1] top.tb_floor_allocator.assigned[0]
+@28
+top.tb_floor_allocator.valid
+[pattern_trace] 1
+[pattern_trace] 0

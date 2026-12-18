@@ -1,0 +1,30 @@
+[*] ParkCore PK-008 evidence. Open with build/regression/system_3x10.ghw
+[timestart] 7440000000000000
+[size] 1500 620
+[pos] -1 -1
+*-44.167143 7440000000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 0
+[signals_width] 160
+[sst_expanded] 0
+@28
++{entry A} top.tb_parkcore_top.raw_a[0]
+@28
++{entry B} top.tb_parkcore_top.raw_b[0]
+@28
++{exit A} top.tb_parkcore_top.raw_a[1]
+@28
++{exit B} top.tb_parkcore_top.raw_b[1]
+@28
++{entry passage} top.tb_parkcore_top.dut.g_zone[0].passage.state
+@28
++{exit passage} top.tb_parkcore_top.dut.g_zone[1].passage.state
+@28
++{entry event} top.tb_parkcore_top.dut.pass_ab[0]
+@28
++{exit event} top.tb_parkcore_top.dut.pass_ab[1]
+@24
+#{total} top.tb_parkcore_top.total[5] top.tb_parkcore_top.total[4] top.tb_parkcore_top.total[3] top.tb_parkcore_top.total[2] top.tb_parkcore_top.total[1] top.tb_parkcore_top.total[0]
+@24
+#{transit} top.tb_parkcore_top.transit[5] top.tb_parkcore_top.transit[4] top.tb_parkcore_top.transit[3] top.tb_parkcore_top.transit[2] top.tb_parkcore_top.transit[1] top.tb_parkcore_top.transit[0]
+[pattern_trace] 1
+[pattern_trace] 0

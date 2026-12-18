@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_parkcore_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="parkcore_pkg" />
+            <top_module name="tb_parkcore_top" />
+            <top_module name="tb_support_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="19738.000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="19743.077333 ms"></ZoomEndTime>
+      <Cursor1Time time="19738.000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="230"></NameColumnWidth>
+      <ValueColumnWidth column_width="110"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="25" />
+   <wvobject type="divider" fp_name="divider260">
+      <obj_property name="label">Clock and reset</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/clk" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+      <obj_property name="label">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/rst" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+      <obj_property name="label">rst</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider263">
+      <obj_property name="label">Sensors</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[2]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[2]</obj_property>
+      <obj_property name="ObjectShortName">[2]</obj_property>
+      <obj_property name="label">floor 1 A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[2]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[2]</obj_property>
+      <obj_property name="ObjectShortName">[2]</obj_property>
+      <obj_property name="label">floor 1 B</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider270">
+      <obj_property name="label">Passage states</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/\g_zone(0)\/passage/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">entry passage state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/\g_zone(1)\/passage/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">exit passage state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/\g_zone(2)\/passage/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">floor 1 passage state</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider274">
+      <obj_property name="label">Counters</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/total" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">total[5:0]</obj_property>
+      <obj_property name="ObjectShortName">total[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="label">total_count</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/count_valid" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">count_valid</obj_property>
+      <obj_property name="ObjectShortName">count_valid</obj_property>
+      <obj_property name="label">count_valid</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider277">
+      <obj_property name="label">Faults</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">flag SEQUENCE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">flag TIMEOUT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[2]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[2]</obj_property>
+      <obj_property name="ObjectShortName">[2]</obj_property>
+      <obj_property name="label">flag COUNT_INTEGRITY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[3]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[3]</obj_property>
+      <obj_property name="ObjectShortName">[3]</obj_property>
+      <obj_property name="label">flag OVER_CAPACITY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[4]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[4]</obj_property>
+      <obj_property name="ObjectShortName">[4]</obj_property>
+      <obj_property name="label">flag WRONG_WAY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[5]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[5]</obj_property>
+      <obj_property name="ObjectShortName">[5]</obj_property>
+      <obj_property name="label">flag TRANSIT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/alarm" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">alarm</obj_property>
+      <obj_property name="ObjectShortName">alarm</obj_property>
+      <obj_property name="label">alarm</obj_property>
+   </wvobject>
+</wave_config>

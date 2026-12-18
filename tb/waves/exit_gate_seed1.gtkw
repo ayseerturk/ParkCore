@@ -1,0 +1,42 @@
+[*] ParkCore PK-007 evidence. Open with build/regression/exit_gate_seed1.ghw
+[timestart] 343000000000000
+[size] 1500 620
+[pos] -1 -1
+*-43.410000 343000000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.tb_exit_gate_fsm.
+[sst_width] 0
+[signals_width] 150
+[sst_expanded] 0
+@28
+top.tb_exit_gate_fsm.phase
+@28
+top.tb_exit_gate_fsm.rst
+@28
++{exit A} top.tb_exit_gate_fsm.sensors[1]
+@28
++{exit B} top.tb_exit_gate_fsm.sensors[0]
+@28
++{entry A} top.tb_exit_gate_fsm.entry_sensors[1]
+@28
++{entry B} top.tb_exit_gate_fsm.entry_sensors[0]
+@28
+top.tb_exit_gate_fsm.emergency
+@200
+-Exit FSM
+@28
+top.tb_exit_gate_fsm.dut.state
+@24
+top.tb_exit_gate_fsm.dut.timer_ticks
+@28
+top.tb_exit_gate_fsm.barrier_open
+@200
+-Entry side (garage full)
+@28
+top.tb_exit_gate_fsm.entry_side.state
+@28
+top.tb_exit_gate_fsm.entry_open
+@28
+top.tb_exit_gate_fsm.entry_denied
+[pattern_trace] 1
+[pattern_trace] 0

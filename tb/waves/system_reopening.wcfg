@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_parkcore_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="parkcore_pkg" />
+            <top_module name="tb_parkcore_top" />
+            <top_module name="tb_support_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="45585.000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="45604.040000 ms"></ZoomEndTime>
+      <Cursor1Time time="45585.000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="230"></NameColumnWidth>
+      <ValueColumnWidth column_width="110"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="13" />
+   <wvobject type="divider" fp_name="divider193">
+      <obj_property name="label">Exit</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/\g_zone(1)\/passage/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">exit passage state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/exit_gate/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">exit gate state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/exit_gate/timer_ticks" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">timer_ticks</obj_property>
+      <obj_property name="ObjectShortName">timer_ticks</obj_property>
+      <obj_property name="label">exit gate timer</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/exit_open" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">exit_open</obj_property>
+      <obj_property name="ObjectShortName">exit_open</obj_property>
+      <obj_property name="label">exit_barrier_open</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider200">
+      <obj_property name="label">Entry</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/entry_gate/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">entry gate state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/entry_gate/timer_ticks" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">timer_ticks</obj_property>
+      <obj_property name="ObjectShortName">timer_ticks</obj_property>
+      <obj_property name="label">entry gate timer</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/entry_open" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">entry_open</obj_property>
+      <obj_property name="ObjectShortName">entry_open</obj_property>
+      <obj_property name="label">entry_barrier_open</obj_property>
+   </wvobject>
+</wave_config>

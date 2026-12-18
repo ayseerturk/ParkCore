@@ -1,0 +1,48 @@
+[*] ParkCore PK-008 evidence. Open with build/regression/system_3x10.ghw
+[timestart] 19738000000000000
+[size] 1500 620
+[pos] -1 -1
+*-42.260253 19738000000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 0
+[signals_width] 160
+[sst_expanded] 0
+@28
++{rst} top.tb_parkcore_top.rst
+@28
++{entry A} top.tb_parkcore_top.raw_a[0]
+@28
++{entry B} top.tb_parkcore_top.raw_b[0]
+@28
++{exit A} top.tb_parkcore_top.raw_a[1]
+@28
++{exit B} top.tb_parkcore_top.raw_b[1]
+@28
++{floor 1 A} top.tb_parkcore_top.raw_a[2]
+@28
++{floor 1 B} top.tb_parkcore_top.raw_b[2]
+@28
++{entry passage} top.tb_parkcore_top.dut.g_zone[0].passage.state
+@28
++{exit passage} top.tb_parkcore_top.dut.g_zone[1].passage.state
+@28
++{floor 1 passage} top.tb_parkcore_top.dut.g_zone[2].passage.state
+@24
+#{total} top.tb_parkcore_top.total[5] top.tb_parkcore_top.total[4] top.tb_parkcore_top.total[3] top.tb_parkcore_top.total[2] top.tb_parkcore_top.total[1] top.tb_parkcore_top.total[0]
+@28
++{count_valid} top.tb_parkcore_top.count_valid
+@28
++{SEQUENCE} top.tb_parkcore_top.flags[0]
+@28
++{TIMEOUT} top.tb_parkcore_top.flags[1]
+@28
++{COUNT_INTEGRITY} top.tb_parkcore_top.flags[2]
+@28
++{OVER_CAPACITY} top.tb_parkcore_top.flags[3]
+@28
++{WRONG_WAY} top.tb_parkcore_top.flags[4]
+@28
++{TRANSIT} top.tb_parkcore_top.flags[5]
+@28
++{alarm} top.tb_parkcore_top.alarm
+[pattern_trace] 1
+[pattern_trace] 0

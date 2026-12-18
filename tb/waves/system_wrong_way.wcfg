@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_parkcore_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="parkcore_pkg" />
+            <top_module name="tb_parkcore_top" />
+            <top_module name="tb_support_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="26040.000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="26112.986667 ms"></ZoomEndTime>
+      <Cursor1Time time="26040.000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="230"></NameColumnWidth>
+      <ValueColumnWidth column_width="110"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="21" />
+   <wvobject type="divider" fp_name="divider172">
+      <obj_property name="label">Sensors</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry B</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_a[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit A</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/raw_b[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit B</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider177">
+      <obj_property name="label">Direction and completion</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/\g_zone(0)\/passage/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">entry passage state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/\g_zone(1)\/passage/state" type="other">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+      <obj_property name="label">exit passage state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/pass_ab[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry complete (pass_ab)</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/pass_ba[0]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+      <obj_property name="label">entry reversed (pass_ba)</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/pass_ab[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit complete (pass_ab)</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/dut/pass_ba[1]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[1]</obj_property>
+      <obj_property name="ObjectShortName">[1]</obj_property>
+      <obj_property name="label">exit reversed (pass_ba)</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider184">
+      <obj_property name="label">Barriers</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/entry_open" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">entry_open</obj_property>
+      <obj_property name="ObjectShortName">entry_open</obj_property>
+      <obj_property name="label">entry_barrier_open</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/exit_open" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">exit_open</obj_property>
+      <obj_property name="ObjectShortName">exit_open</obj_property>
+      <obj_property name="label">exit_barrier_open</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider187">
+      <obj_property name="label">Counters</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/total" type="array">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">total[5:0]</obj_property>
+      <obj_property name="ObjectShortName">total[5:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+      <obj_property name="label">total_count</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider189">
+      <obj_property name="label">Faults</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/flags[4]" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">[4]</obj_property>
+      <obj_property name="ObjectShortName">[4]</obj_property>
+      <obj_property name="label">flag WRONG_WAY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/alarm" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">alarm</obj_property>
+      <obj_property name="ObjectShortName">alarm</obj_property>
+      <obj_property name="label">alarm</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_parkcore_top/alarm_ack" type="logic">
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="ElementShortName">alarm_ack</obj_property>
+      <obj_property name="ObjectShortName">alarm_ack</obj_property>
+      <obj_property name="label">alarm_ack</obj_property>
+   </wvobject>
+</wave_config>

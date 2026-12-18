@@ -1,0 +1,42 @@
+[*] ParkCore PK-006 report evidence. Open with build/regression/passage_chain.ghw
+[timestart] 0
+[size] 1500 620
+[pos] -1 -1
+*-46.500000 101125000000000 7000000000000 40375000000000 101125000000000 162125000000000 223375000000000 312375000000000 406125000000000 426375000000000 460125000000000 516070000000000 536375000000000 595125000000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.tb_passage_chain.
+[sst_width] 0
+[signals_width] 150
+[sst_expanded] 0
+@28
+top.tb_passage_chain.phase
+top.tb_passage_chain.rst
+@200
+-Raw inputs (A, B)
+@28
++{raw A} top.tb_passage_chain.raw[1]
++{raw B} top.tb_passage_chain.raw[0]
+@200
+-Conditioned (A, B)
+@28
++{clean A} top.tb_passage_chain.clean[1]
++{clean B} top.tb_passage_chain.clean[0]
+@200
+-Passage FSM
+@28
+top.tb_passage_chain.passage.state
+@24
+top.tb_passage_chain.passage.idle_ticks
+@28
+top.tb_passage_chain.pass_ab
+top.tb_passage_chain.pass_ba
+top.tb_passage_chain.seq_fault
+top.tb_passage_chain.timeout
+@200
+-Totals
+@24
+top.tb_passage_chain.count_ab
+top.tb_passage_chain.count_ba
+top.tb_passage_chain.count_fault
+[pattern_trace] 1
+[pattern_trace] 0
